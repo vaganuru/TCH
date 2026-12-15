@@ -1,6 +1,3 @@
-line1
-  indented {
-}
 # Telugu Community Hamburg e.V. – static website
 
 Lightweight rebuild of telugucommunityhamburg.de with **Vite + React + React Router**.
