@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { NAV, ORG } from '../data/site.js';
+import { NAV, ORG, CREDIT } from '../data/site.js';
 import { ContactList, SocialLinks } from './Contact.jsx';
 
 export default function Footer() {
@@ -28,7 +28,13 @@ export default function Footer() {
         </div>
       </div>
       <div className="footer-bottom">
-        © {new Date().getFullYear()} {ORG.name}
+        <span>© {new Date().getFullYear()} {ORG.name}</span>
+        {CREDIT && (
+          <a className="credit" href={CREDIT.url} target="_blank" rel="noreferrer">
+            {CREDIT.photo && <img src={CREDIT.photo} alt="" width="28" height="28" loading="lazy" />}
+            <span>Website developed by <strong>{CREDIT.name}</strong></span>
+          </a>
+        )}
       </div>
     </footer>
   );
