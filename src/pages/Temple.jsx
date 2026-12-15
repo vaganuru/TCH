@@ -32,7 +32,7 @@ export default function Temple() {
         <div className="container">
           <div className="card pooja">
             <h2>🪔 Saturday Pooja – Sri Vari Darshanam</h2>
-            <p><strong>Every Saturday, 11:00 – 19:00</strong> at Hindu Mandir Hamburg</p>
+            <p><strong>Every Saturday, 16:00 – 19:00</strong> at Hindu Mandir Hamburg</p>
             <ul className="pill-list">
               <li>Vishnu Sahasranama Parayanam</li>
               <li>Govinda Namalu</li>
