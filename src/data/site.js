@@ -25,9 +25,9 @@ export const NAV = [
   { to: '/gallery', label: 'Gallery', icon: '🖼️' },
   { to: '/events', label: 'Events', icon: '🎉' },
   { to: '/calendar', label: 'Calendar', icon: '📅' },
+  { to: '/contact', label: 'Contact', icon: '📞' },
   { to: '/leadership', label: 'Leadership', icon: '🧑‍💼' },
   { to: '/temple', label: 'Temple Project', icon: '🛕' },
-  { to: '/contact', label: 'Contact', icon: '📞' },
 ];
 
 const A = (file) => `/media/${file}`;
