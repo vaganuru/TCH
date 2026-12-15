@@ -15,6 +15,9 @@ const OUT = path.resolve('public/media');
 const SELF = [...new Set([process.env.URL, process.env.SITE_FALLBACK_URL].filter(Boolean))];
 
 const FILES = {
+  // header banner & logo
+  'headerbg1.png': 'headerbg1-83e0d561ccbfdcd09359938afc733241e0a14b1b30502bca83ae1ebc4773cd14.png',
+  'tch-logo.ico': 'tch-62e04b918d14c98bc8447835e6009f21b30107c8f78797de1696127976b48b1a.ico',
   // home
   'slide8.jpeg': 'slide8-8b1d8eeb403a8484dd1e9c2ce6b69c29f77503bd957b5a39e27d2ba5ceedbcad.jpeg',
   'calender.jpeg': 'calender-e6593ce60b959fd1f6f27434581794571a06e2c3ae51fb7c1cd8d2ab0da60a8d.jpeg',
