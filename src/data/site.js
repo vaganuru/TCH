@@ -126,7 +126,6 @@ export const LEADERSHIP = [
   { name: 'Rajendra Prasad Vatambeti', role: 'Chairperson', image: A('president.jpeg') },
   { name: 'Suman Chaganti', role: 'Vice Chairperson', image: A('vp.jpeg') },
   { name: 'Srimadhavi Nakarikanti', role: 'General Secretary', image: A('gs.jpeg') },
-  { name: 'Kishore Kumar Dasugari', role: 'Joint Secretary', image: A('js.jpeg') },
   { name: 'Syed Shahin Sulthana', role: 'Treasurer', image: A('finance.jpeg') },
   { name: 'Chanakya Vajjala', role: 'Deputy Treasurer', image: A('afc.jpeg') },
   { name: 'Bharath Reddy Inimerla', role: 'Youth Coordinator', image: A('sport.jpeg') },
