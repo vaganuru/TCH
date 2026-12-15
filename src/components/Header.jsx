@@ -2,6 +2,8 @@ import { useState, useEffect } from 'react';
 import { NavLink, Link, useLocation } from 'react-router-dom';
 import { NAV, ORG } from '../data/site.js';
 
+// Same header as the original site: banner image (logo, title and temple are
+// part of the image) with a centred purple menu bar underneath.
 export default function Header() {
   const [open, setOpen] = useState(false);
   const { pathname } = useLocation();
@@ -11,30 +13,24 @@ export default function Header() {
 
   return (
     <header className="header">
-      <div className="container header-inner">
-        <Link to="/" className="brand">
-          <img src="/favicon.svg" alt="" width="40" height="40" />
-          <span>
-            <strong>Telugu Community Hamburg</strong>
-            <small>e.V. · since {ORG.founded}</small>
-          </span>
-        </Link>
+      <Link to="/" className="header-banner" aria-label={`${ORG.name} – Home`} />
+      <nav className="navbar">
         <button
           className="menu-toggle"
-          aria-label="Toggle menu"
+          aria-label="Toggle navigation"
           aria-expanded={open}
           onClick={() => setOpen((o) => !o)}
         >
           <span /><span /><span />
         </button>
-        <nav className={`nav ${open ? 'open' : ''}`}>
+        <div className={`nav ${open ? 'open' : ''}`}>
           {NAV.map((n) => (
             <NavLink key={n.to} to={n.to} end={n.to === '/'}>
-              <span aria-hidden="true">{n.icon}</span> {n.label}
+              {n.icon} {n.label}
             </NavLink>
           ))}
-        </nav>
-      </div>
+        </div>
+      </nav>
     </header>
   );
 }
