@@ -189,6 +189,9 @@ button { font: inherit; cursor: pointer; }
 .footer-links a { text-decoration: none; }
 .footer-links a:hover { color: var(--saffron); }
 .footer .social a { background: rgba(255,255,255,.12); }
-.footer-bottom { text-align: center; padding: 18px; margin-top: 40px; border-top: 1px solid rgba(255,255,255,.12); font-size: .85rem; }
+.footer-bottom { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 24px; text-align: center; padding: 18px; margin-top: 40px; border-top: 1px solid rgba(255,255,255,.12); font-size: .85rem; }
+.credit { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; opacity: .9; }
+.credit:hover { opacity: 1; color: var(--saffron) !important; }
+.credit img { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; border: 2px solid rgba(255,255,255,.35); }
 @media (max-width: 820px) { .footer-grid { grid-template-columns: 1fr; } }
 
