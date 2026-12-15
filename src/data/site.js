@@ -18,6 +18,13 @@ export const ORG = {
   instagram: 'https://www.instagram.com/tchhamburg/',
 };
 
+// Website credit shown in the footer (set to null to hide)
+export const CREDIT = {
+  name: 'Bharathi Vanganuru',
+  url: 'https://github.com/vaganuru',
+  photo: 'https://avatars.githubusercontent.com/u/170834?s=96',
+};
+
 export const NAV = [
   { to: '/', label: 'Home', icon: '🏠' },
   { to: '/about', label: 'About Us', icon: 'ℹ️' },
